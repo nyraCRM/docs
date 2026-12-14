@@ -3,7 +3,7 @@
   <h1>Nyra Documentation</h1>
   <p><strong>The reference for Nyra — an open-source, relationship-first CRM.</strong></p>
   <p>
-    <a href="https://nyracrm.github.io/docs/"><img alt="Read the docs" src="https://img.shields.io/badge/read-the_docs-FF6B5B?style=for-the-badge" /></a>
+    <a href="https://nyracrm.github.io/docs/"><img alt="Read the documentation" src="https://img.shields.io/badge/Read_the_documentation-FF6B5B?style=for-the-badge&logoColor=white" /></a>
   </p>
 </div>
 
